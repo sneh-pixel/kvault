@@ -1,0 +1,7 @@
+target/
+data/
+*.wal
+*.wal.compact
+.idea/
+*.iml
+.vscode/
